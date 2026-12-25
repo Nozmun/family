@@ -1,0 +1,13 @@
+{
+  "enabledPlugins": {
+    "trader-skill@trader-skill": true
+  },
+  "extraKnownMarketplaces": {
+    "trader-skill": {
+      "source": {
+        "source": "github",
+        "repo": "Jakeschincariol/trader-skill"
+      }
+    }
+  }
+}
